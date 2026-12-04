@@ -1,8 +1,8 @@
 {
-  "name": "DANUWA-MD",
-  "description": "Javascript WhatsApp bot made by Danuka Dissanayake",
-  "logo": "https://github.com/DANUWA-MD/DANUWA-MD/blob/main/images/DANUWA-MD.png?raw=true",
-  "keywords": ["DANUWA-MD"],
+  "name": "THINUVA-MD",
+  "description": "Javascript WhatsApp bot made by Thinura Samuditha",
+  "logo": "https://github.com/Thinura12/-/blob/main/images/Gemini_Generated_Image_edzwvvedzwvvedzw.jpeg",
+  "keywords": ["THINUVA-MD"],
   "success_url": "/",
 
   "env": {
